@@ -6,7 +6,8 @@
       "Bash(git config:*)",
       "Bash(gh:*)",
       "Bash(git remote add:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial implementation of ASCII N-Queen solver\n\n- Complete C implementation with modular architecture\n- Pure ASCII output (Q, ., +, -, |) - no Unicode\n- Backtracking algorithm with optimizations\n- Find all solutions by default (configurable)\n- Comprehensive CLI with progress visualization\n- Performance statistics and timing\n- Full documentation and design specs\n- Cross-platform build system with Makefile\n\nFeatures:\n- Board sizes 4-20 supported\n- Real-time progress display\n- Multiple output modes (verbose, quiet)\n- Solution validation and statistics\n- Memory-safe implementation\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
     ],
     "deny": [],
     "ask": []
